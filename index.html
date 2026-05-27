@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="PMAX BrandCom — Total Brand Communications Sales Kit & PR Serial Content Package">
+<title>PMAX BrandCom — Sales Kit & Serial Content</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg:#0000ff; --bg-alt:#0000cc; --bg-deep:#00009a;
+  --ink:#f5f5f7; --ink-dim:#c0c0d0; --ink-faint:#7a7a9a;
+  --accent:#ff6000; --accent-soft:#ff600022;
+  --line:rgba(255,255,255,0.12); --max:1180px;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--ink);font:400 17px/1.7 'Inter',system-ui,sans-serif;overflow-x:hidden}
+::selection{background:var(--accent);color:#fff}
+
+/* NAV */
+.topbar{position:fixed;top:0;left:0;right:0;z-index:100;padding:18px 40px;display:flex;align-items:center;justify-content:space-between;background:rgba(0,0,154,0.92);backdrop-filter:blur(18px);border-bottom:1px solid var(--line)}
+.topbar .logo{font-weight:700;font-size:15px;letter-spacing:.5px;color:var(--ink)}
+.topbar .logo span{color:var(--accent)}
+.topbar nav a{color:var(--ink-dim);text-decoration:none;font-size:13px;font-weight:500;margin-left:28px;transition:color .2s}
+.topbar nav a:hover{color:var(--accent)}
+
+/* SECTIONS */
+section{padding:100px 40px}
+.wrap{max-width:var(--max);margin:0 auto}
+.eyebrow{font-size:13px;letter-spacing:3px;text-transform:uppercase;color:var(--accent);font-weight:600;margin-bottom:16px;display:flex;align-items:center;gap:12px}
+.eyebrow::before{content:'';width:32px;height:2px;background:var(--accent)}
+h1{font:800 clamp(36px,5vw,56px)/1.12 'Inter',sans-serif;color:var(--ink);margin-bottom:28px}
+h1 em{font-family:'Instrument Serif',serif;font-style:italic;font-weight:400}
+h2{font:700 clamp(28px,3.5vw,42px)/1.18 'Inter',sans-serif;color:var(--ink);margin-bottom:20px}
+h2 em{font-family:'Instrument Serif',serif;font-style:italic;font-weight:400}
+h3{font:700 20px/1.3 'Inter',sans-serif;margin-bottom:10px}
+p.lead{font-size:19px;line-height:1.7;color:var(--ink-dim);margin-bottom:24px;max-width:800px}
+p.body-text{font-size:16px;line-height:1.75;color:var(--ink-dim);margin-bottom:20px;max-width:820px}
+.quote-block{border-left:3px solid var(--accent);padding:20px 0 20px 28px;margin:32px 0;max-width:800px}
+.quote-block p{font-size:17px;font-style:italic;color:var(--ink);line-height:1.7}
+.quote-block cite{display:block;margin-top:12px;font-size:14px;font-style:normal;color:var(--accent);font-weight:600}
+
+/* COVER */
+#cover{min-height:100vh;display:flex;align-items:center;justify-content:center;text-align:center;padding-top:80px;background:var(--bg-deep);position:relative;overflow:hidden}
+#cover .ambient{position:absolute;inset:0;background:radial-gradient(ellipse at 30% 50%,rgba(0,0,255,0.4),transparent 70%),radial-gradient(ellipse at 70% 60%,rgba(255,96,0,0.08),transparent 60%)}
+#cover .wrap{position:relative;z-index:2}
+#cover .badge{display:inline-block;padding:6px 18px;border:1px solid var(--line);border-radius:20px;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--ink-dim);margin-bottom:32px}
+#cover h1{font-size:clamp(40px,5.5vw,64px);margin-bottom:24px}
+#cover p.lead{margin:0 auto 40px;text-align:center}
+#cover .meta{display:flex;gap:32px;justify-content:center;flex-wrap:wrap;margin-top:16px}
+#cover .meta span{font-size:13px;color:var(--ink-faint);font-weight:500}
+
+/* ALTERNATING SECTIONS */
+.sec-deep{background:var(--bg-deep)}
+.sec-blue{background:var(--bg)}
+.sec-alt{background:var(--bg-alt)}
+
+/* STRATEGY TABLE */
+.strategy-table{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--line);border-radius:12px;overflow:hidden;margin:32px 0}
+.strategy-table .cell{background:rgba(255,255,255,0.04);padding:24px 28px}
+.strategy-table .cell.label{font-size:13px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:var(--accent)}
+.strategy-table .cell.value{font-size:15px;color:var(--ink-dim);line-height:1.6}
+
+/* CARDS */
+.card-row{display:grid;gap:20px;margin:32px 0}
+.card-row.cols-2{grid-template-columns:repeat(2,1fr)}
+.card-row.cols-3{grid-template-columns:repeat(3,1fr)}
+.card-row.cols-5{grid-template-columns:repeat(5,1fr)}
+.card{background:rgba(255,255,255,0.04);border:1px solid var(--line);border-radius:12px;padding:28px;transition:border-color .3s,transform .3s}
+.card:hover{border-color:var(--accent);transform:translateY(-4px)}
+.card .num{font-size:32px;font-weight:800;color:var(--accent);margin-bottom:8px}
+.card h4{font-size:16px;font-weight:700;margin-bottom:8px}
+.card p{font-size:14px;color:var(--ink-dim);line-height:1.6}
+.card .tag{display:inline-block;font-size:11px;letter-spacing:1px;text-transform:uppercase;color:var(--accent);font-weight:700;margin-bottom:8px}
+
+/* PIPELINE */
+.pipeline{display:flex;gap:4px;margin:40px 0;position:relative}
+.pipeline::after{content:'';position:absolute;bottom:-20px;left:0;right:0;height:3px;background:linear-gradient(90deg,var(--accent),var(--bg-deep));border-radius:2px}
+.pipe-stage{flex:1;background:rgba(255,255,255,0.05);border:1px solid var(--line);border-radius:10px;padding:20px 16px;text-align:center;transition:all .3s}
+.pipe-stage:hover{background:rgba(255,96,0,0.08);border-color:var(--accent)}
+.pipe-stage .step{font-size:11px;letter-spacing:2px;text-transform:uppercase;color:var(--accent);font-weight:700;margin-bottom:6px}
+.pipe-stage h4{font-size:15px;font-weight:600}
+.pipe-stage p{font-size:12px;color:var(--ink-faint);margin-top:6px;line-height:1.4}
+
+/* LANG TOGGLE */
+.lang-tabs{display:flex;gap:0;margin:28px 0 20px;border-bottom:2px solid var(--line)}
+.lang-tab{padding:10px 24px;font-size:14px;font-weight:600;cursor:pointer;color:var(--ink-dim);border-bottom:2px solid transparent;margin-bottom:-2px;transition:all .2s}
+.lang-tab.active{color:var(--accent);border-bottom-color:var(--accent)}
+.lang-content{display:none}
+.lang-content.active{display:block}
+
+/* PART SERIAL */
+.part-header{display:flex;align-items:center;gap:16px;margin-bottom:24px}
+.part-number{width:56px;height:56px;border-radius:50%;background:var(--accent);display:flex;align-items:center;justify-content:center;font-size:22px;font-weight:800;color:#fff;flex-shrink:0}
+.part-title{font-size:24px;font-weight:700}
+.part-subtitle{font-size:14px;color:var(--ink-dim)}
+
+/* FORMAT SHIP */
+.format-ship{display:flex;gap:12px;flex-wrap:wrap;margin:20px 0}
+.format-chip{display:inline-flex;align-items:center;gap:6px;padding:6px 16px;border-radius:20px;background:rgba(255,96,0,0.12);font-size:12px;font-weight:600;color:var(--accent)}
+
+/* GTM FRAMEWORK */
+.gtm-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:16px;margin:32px 0}
+.gtm-item{text-align:center;padding:24px 16px;background:rgba(255,255,255,0.04);border:1px solid var(--line);border-radius:12px;transition:border-color .3s}
+.gtm-item:hover{border-color:var(--accent)}
+.gtm-item .icon{font-size:28px;margin-bottom:12px}
+.gtm-item h4{font-size:14px;font-weight:700;margin-bottom:6px}
+.gtm-item p{font-size:12px;color:var(--ink-dim);line-height:1.5}
+
+/* MAPPING TABLE */
+.map-table{width:100%;border-collapse:separate;border-spacing:0;border-radius:12px;overflow:hidden;margin:32px 0}
+.map-table th{background:var(--bg-deep);padding:14px 20px;text-align:left;font-size:13px;letter-spacing:1px;text-transform:uppercase;color:var(--accent);font-weight:700;border-bottom:1px solid var(--line)}
+.map-table td{padding:14px 20px;font-size:14px;color:var(--ink-dim);border-bottom:1px solid rgba(255,255,255,0.06);line-height:1.5}
+.map-table tr:hover td{background:rgba(255,96,0,0.04)}
+.map-table .highlight{color:var(--accent);font-weight:600}
+
+/* CTA */
+#cta{text-align:center;padding:120px 40px;background:var(--bg-deep)}
+#cta h2{margin-bottom:16px}
+#cta .contact-row{display:flex;gap:40px;justify-content:center;margin-top:32px;flex-wrap:wrap}
+#cta .contact-item{text-align:center}
+#cta .contact-item .label{font-size:12px;letter-spacing:1px;text-transform:uppercase;color:var(--accent);font-weight:600;margin-bottom:4px}
+#cta .contact-item a,.contact-item span{color:var(--ink);text-decoration:none;font-size:15px;font-weight:500}
+
+/* FOOTER */
+footer{padding:24px 40px;text-align:center;font-size:12px;color:var(--ink-faint);border-top:1px solid var(--line)}
+
+/* RESPONSIVE */
+@media(max-width:900px){
+  .card-row.cols-5,.gtm-grid{grid-template-columns:repeat(2,1fr)}
+  .pipeline{flex-direction:column}
+  .strategy-table{grid-template-columns:1fr}
+  .topbar nav{display:none}
+  section{padding:60px 20px}
+}
+@media(max-width:600px){
+  .card-row.cols-2,.card-row.cols-3{grid-template-columns:1fr}
+  .map-table{font-size:12px}
+}
+</style>
+</head>
+<body>
+
+<!-- TOPBAR -->
+<div class="topbar">
+  <div class="logo">PMAX<span>.BrandCom</span></div>
+  <nav>
+    <a href="#press-release">Press Release</a>
+    <a href="#part01">Part 01</a>
+    <a href="#part02">Part 02</a>
+    <a href="#part03">Part 03</a>
+    <a href="#part04">Part 04</a>
+    <a href="#part05">Part 05</a>
+    <a href="#gtm">GTM Framework</a>
+  </nav>
+</div>
+
+<!-- COVER -->
+<section id="cover">
+  <div class="ambient"></div>
+  <div class="wrap">
+    <div class="badge">Sales Kit &amp; Serial Content · 2026</div>
+    <h1>Total Brand<br>Communications<br><em>Serial Sales Kit.</em></h1>
+    <p class="lead">Press release, 5-part PR serial content, social media content system, case study mapping, and GTM bundle framework — built for the BD team.</p>
+    <div class="meta">
+      <span>Source: Nga's VN Master V4</span>
+      <span>Audience: Enterprise CEOs · CMOs · BD Teams</span>
+      <span>Format: PR · Social · Sales Kit · GTM</span>
+    </div>
+  </div>
+</section>
+
+<!-- STRATEGIC ALIGNMENT -->
+<section class="sec-blue">
+  <div class="wrap">
+    <div class="eyebrow">Strategic Alignment</div>
+    <h2>Updated Narrative <em>Spine.</em></h2>
+    <p class="lead">The core narrative centers on brand investment effectiveness. PMAX Total Brand Communications is a solution for enterprises investing across brand, media, creator, commerce, and measurement — but still struggling to integrate and measure the full return.</p>
+
+    <div class="strategy-table">
+      <div class="cell label">Market Reality</div>
+      <div class="cell value">Consumers move continuously across online, offline, media, creator, commerce, and sales touchpoints.</div>
+      <div class="cell label">Business Pressure</div>
+      <div class="cell value">Brand communication investment becomes more complex and expensive as channels multiply.</div>
+      <div class="cell label">Enterprise Challenge</div>
+      <div class="cell value">Many companies respond by building large internal teams, but those teams often still operate in separated systems.</div>
+      <div class="cell label">PMAX Solution</div>
+      <div class="cell value">Total Brand Communications integrates strategy-to-execution services with brand and business effectiveness measurement packages.</div>
+      <div class="cell label">Operating Model</div>
+      <div class="cell value">INPUT → DEFINE → CREATE → DELIVER → LEARN turns brand campaigns into a closed-loop learning and optimization system.</div>
+      <div class="cell label">Commercial Implication</div>
+      <div class="cell value">Future brand growth belongs to enterprises that can integrate and measure brand investment inside one growth system.</div>
+    </div>
+  </div>
+</section>
+
+<!-- PRESS RELEASE -->
+<section id="press-release" class="sec-deep">
+  <div class="wrap">
+    <div class="eyebrow">Master Press Release</div>
+    <h2>PMAX Introduces <em>Total Brand Communications.</em></h2>
+
+    <div class="lang-tabs" data-group="pr">
+      <div class="lang-tab active" onclick="switchLang('pr','vi')">Tiếng Việt</div>
+      <div class="lang-tab" onclick="switchLang('pr','en')">English</div>
+    </div>
+
+    <div class="lang-content active" data-group="pr" data-lang="vi">
+      <h3 style="color:var(--accent);margin-bottom:20px">PMAX Giới Thiệu Giải Pháp Truyền Thông Thương Hiệu Tổng Thể — Total Brand Communications</h3>
+      <p class="body-text">TP. Hồ Chí Minh — PMAX giới thiệu Giải Pháp Truyền Thông Thương Hiệu Tổng Thể (PMAX Total Brand Communications) được xây dựng nhằm cung cấp các dịch vụ truyền thông thương hiệu tích hợp cùng các gói đo lường hiệu quả kinh doanh cho doanh nghiệp.</p>
+      <p class="body-text">Gói giải pháp này được ra mắt trong bối cảnh các nhà lãnh đạo doanh nghiệp và lãnh đạo marketing đang đối mặt với một môi trường tăng trưởng ngày càng nhiều thử thách & áp lực hơn. Người tiêu dùng di chuyển liên tục qua nhiều kênh truyền thông tích hợp với bán hàng từ online xuống offline, từ đó dẫn đến chi phí đầu tư cho truyền thông thương hiệu tăng lũy tiến theo tốc độ phát triển đa dạng kênh.</p>
+      <p class="body-text">Và để thương hiệu đạt được hai mục tiêu song song là xây dựng brand equity trong dài hạn và chứng minh hiệu quả thương mại trong ngắn hạn, nhiều doanh nghiệp hiện tại vẫn đang duy trì giải pháp là xây dựng đội ngũ nhân sự nội bộ hùng hậu gồm Branding, Media, Creator, Commerce và Measurement với cơ cấu vận hành như những hệ thống tách rời. Tuy nhiên hiệu quả trả về trên thực tế cả về chất lượng truyền thông và hiệu quả đo lường kinh doanh vẫn chưa thực sự được tối ưu hóa.</p>
+      <p class="body-text"><strong>PMAX Total Brand Communications được xây dựng để giải quyết bài toán đó.</strong></p>
+      <div class="quote-block">
+        <p>"Hiệu quả đầu tư thương hiệu của doanh nghiệp sẽ phụ thuộc vào khả năng tích hợp và đo lường hiệu quả các hạng mục đầu tư về xây dựng câu chuyện thương hiệu, tối ưu truyền thông thương hiệu, phương thức tích hợp truyền thông thương hiệu với dịch vụ thương mại bán hàng cũng như cách thức đo lường hiệu quả đầu tư thương hiệu đa tầng."</p>
+        <cite>Nga Đào — Managing Director, PMAX</cite>
+      </div>
+      <p class="body-text">Năng lực tích hợp dịch vụ & đo lường hiệu quả của PMAX Total Brand Communications được đúc kết từ kinh nghiệm hàng thập kỷ đồng hành cùng hơn 700 thương hiệu, đội ngũ 250+ nhân sự đa chuyên môn, cùng với hệ sinh thái đo lường (marketing science) gồm PAXY, MMM, CFP, ScanMax và AuditVista.</p>
+      <p class="body-text">PMAX Total Brand Communications vận hành theo mô hình "closed-loop" INPUT → DEFINE → CREATE → DELIVER → LEARN. Mô hình này giúp các chiến dịch thương hiệu liên tục được cải thiện hiệu quả thông qua dữ liệu phản hồi thực tế từ thị trường.</p>
+    </div>
+
+    <div class="lang-content" data-group="pr" data-lang="en">
+      <h3 style="color:var(--accent);margin-bottom:20px">PMAX Introduces Total Brand Communications — An Integrated Brand-Performance System Built for Enterprise Growth</h3>
+      <p class="body-text">Ho Chi Minh City — PMAX officially introduces Total Brand Communications, an integrated solution that combines brand communications services with business-effectiveness measurement and analysis for enterprises.</p>
+      <p class="body-text">The launch comes as business and marketing leaders face a more demanding growth environment. Consumers now move fluidly across online and offline channels, making brand communications more complex and increasing investment demands as touchpoints continue to expand.</p>
+      <p class="body-text">To build long-term brand equity while proving short-term commercial impact, many enterprises have invested in large internal teams across Branding, Media, Creator, Commerce, and Measurement. Yet these functions often still operate in silos, limiting both communication quality and the effectiveness of business measurement.</p>
+      <p class="body-text"><strong>PMAX built Total Brand Communications to address this challenge.</strong></p>
+      <div class="quote-block">
+        <p>"Brand investment is only as effective as an enterprise's ability to integrate and measure its key components — from brand storytelling and communications optimization to the connection between brand communications, commerce, and sales, as well as multi-layered effectiveness measurement."</p>
+        <cite>Nga Dao — Managing Director, PMAX</cite>
+      </div>
+      <p class="body-text">PMAX Total Brand Communications combines integrated service and measurement capabilities built on decades of experience supporting more than 700 brands, a team of 250+ specialists, and a marketing science ecosystem that includes PAXY, MMM, CFP, ScanMax, and AuditVista.</p>
+      <p class="body-text">The solution operates through a closed-loop model: INPUT → DEFINE → CREATE → DELIVER → LEARN — helping brand campaigns improve continuously through real market feedback, creative performance data, and media optimization signals.</p>
+    </div>
+  </div>
+</section>
+
+<!-- PART 01 -->
+<section id="part01" class="sec-blue">
+  <div class="wrap">
+    <div class="part-header">
+      <div class="part-number">01</div>
+      <div><div class="part-title">Why Brand Investment Needs a New Operating Model</div><div class="part-subtitle">Opening article — reframes the market problem into a senior business issue</div></div>
+    </div>
+    <div class="lang-tabs" data-group="p1">
+      <div class="lang-tab active" onclick="switchLang('p1','vi')">Tiếng Việt</div>
+      <div class="lang-tab" onclick="switchLang('p1','en')">English</div>
+    </div>
+    <div class="lang-content active" data-group="p1" data-lang="vi">
+      <h3>Kết Thúc Thời Kỳ Vận Hành Marketing Phân Mảnh</h3>
+      <p class="body-text">Trong nhiều năm, rất nhiều doanh nghiệp vẫn duy trì hệ thống vận hành marketing thông qua các cấu trúc đội ngũ phân mảnh. Nhóm nhân sự nội bộ chia ra nhiều mảng gồm Branding, Media, Creator, Commerce và Measurement với cơ cấu vận hành như những hệ thống tách rời.</p>
+      <p class="body-text">Vấn đề marketing phân mảnh không chỉ dừng lại ở cơ cấu tổ chức mà còn diễn ra ở cách các thương hiệu đo lường mục tiêu Brand building và Business Performance. Mỗi khoản đầu tư thương hiệu chi ra đều cần góp phần tạo ra nhu cầu mua hàng, và ngược lại mỗi hoạt động tối ưu chuyển đổi đều ảnh hưởng trực tiếp đến ấn tượng về thương hiệu.</p>
+      <p class="body-text">PMAX Total Brand Communications được xây dựng phù hợp với bối cảnh mới thị trường: một hệ thống brand-performance tích hợp đầy đủ các dịch vụ strategy, creative, media, creator, commerce & measurement cùng vận hành chung trong một hệ thống tăng trưởng đồng nhất.</p>
+    </div>
+    <div class="lang-content" data-group="p1" data-lang="en">
+      <h3>The End of Fragmented Marketing</h3>
+      <p class="body-text">In recent years, many enterprises have continued to approach marketing through separate operating structures. One partner manages branding. Another manages media. Another manages creator, commerce, or measurement. The internal team is then left to coordinate fragmented workstreams, reconcile disconnected KPIs, and manually connect reporting systems.</p>
+      <p class="body-text">This model creates unnecessary operational pressure for marketing teams, while also making it difficult for CMOs and business leaders to see clearly how each investment contributes to brand growth and business performance.</p>
+      <p class="body-text">PMAX Total Brand Communications is built for this new reality: a system that helps enterprises connect branding, media, creator, commerce, and measurement into one integrated operating model.</p>
+    </div>
+    <div class="format-ship">
+      <span class="format-chip">LinkedIn Carousel</span>
+      <span class="format-chip">Motion Graphic</span>
+      <span class="format-chip">PR Snippet</span>
+    </div>
+  </div>
+</section>
+
+<!-- PART 02 -->
+<section id="part02" class="sec-deep">
+  <div class="wrap">
+    <div class="part-header">
+      <div class="part-number">02</div>
+      <div><div class="part-title">The Closed-Loop BrandCom System</div><div class="part-subtitle">System explainer — the operating model that makes BrandCom work</div></div>
+    </div>
+    <div class="lang-tabs" data-group="p2">
+      <div class="lang-tab active" onclick="switchLang('p2','vi')">Tiếng Việt</div>
+      <div class="lang-tab" onclick="switchLang('p2','en')">English</div>
+    </div>
+    <div class="lang-content active" data-group="p2" data-lang="vi">
+      <h3>Mô Hình Vận Hành Thương Hiệu Của PMAX</h3>
+      <p class="body-text">Một chiến dịch thương hiệu được đánh giá là hiệu quả thì việc đo lường không nên chỉ dừng lại khi chiến dịch kết thúc. Nếu hệ thống vận hành thương hiệu được thiết kế tốt, mỗi chiến dịch thương hiệu sẽ tạo ra các tác động tích cực đến thị trường mục tiêu, thu thập được những dữ liệu về hành vi người tiêu dùng và góp phần bồi đắp năng lực chuyên môn quản trị thương hiệu mạnh hơn cho đội ngũ nhân sự nội bộ.</p>
+    </div>
+    <div class="lang-content" data-group="p2" data-lang="en">
+      <h3>PMAX Brand Operating Model — From Strategy To Execution</h3>
+      <p class="body-text">A brand communications strategy is most effective when it is translated into a clear operating model. That is why PMAX Total Brand Communications is built around a five-stage closed-loop system, designed to help enterprises plan, execute, measure, and continuously optimize brand communication activities.</p>
+    </div>
+
+    <div class="pipeline">
+      <div class="pipe-stage"><div class="step">01 — Input</div><h4>Business & Marketing Strategy</h4><p>Business context, growth objectives, market dynamics, consumer behavior</p></div>
+      <div class="pipe-stage"><div class="step">02 — Define</div><h4>Brand Strategy</h4><p>Business problem, brand role, communication system, measurement framework</p></div>
+      <div class="pipe-stage"><div class="step">03 — Create</div><h4>Creative & Content</h4><p>Brand story, creative platform, strategic assets, Creative-for-Performance</p></div>
+      <div class="pipe-stage"><div class="step">04 — Deliver</div><h4>Integrated Media</h4><p>O2O media, creator ecosystem, commerce touchpoints, sales channels</p></div>
+      <div class="pipe-stage"><div class="step">05 — Learn</div><h4>Data & MMM</h4><p>Market feedback, creative data, media signals, business measurement</p></div>
+    </div>
+    <p class="body-text" style="margin-top:40px;text-align:center;color:var(--ink-faint);font-style:italic">Closed-loop: Stage 05 feeds directly back into Stage 01 — every campaign becomes a foundation for the next.</p>
+    <div class="format-ship">
+      <span class="format-chip">Explainer Video 30-45s</span>
+      <span class="format-chip">Sales Deck Slide</span>
+      <span class="format-chip">Website Module</span>
+    </div>
+  </div>
+</section>
+
+<!-- PART 03 -->
+<section id="part03" class="sec-blue">
+  <div class="wrap">
+    <div class="part-header">
+      <div class="part-number">03</div>
+      <div><div class="part-title">Integrated Services from Strategy to Execution</div><div class="part-subtitle">Solution architecture — what Total Brand Communications actually integrates</div></div>
+    </div>
+    <div class="lang-tabs" data-group="p3">
+      <div class="lang-tab active" onclick="switchLang('p3','vi')">Tiếng Việt</div>
+      <div class="lang-tab" onclick="switchLang('p3','en')">English</div>
+    </div>
+    <div class="lang-content active" data-group="p3" data-lang="vi">
+      <h3>PMAX Total Brand Communications Tích Hợp Những Tính Năng Gì?</h3>
+      <p class="body-text">Total Brand Communications được xây dựng để giải quyết một thực tế ngày càng rõ rệt trên thị trường: khi người tiêu dùng không còn di chuyển theo hành trình tuyến tính, doanh nghiệp cũng không thể tiếp tục vận hành Marketing theo những hệ thống tách biệt.</p>
+      <p class="body-text">PMAX Total Brand Communications được xây dựng để kết nối toàn bộ hệ thống đó thành một growth engine thống nhất — nơi Strategy, Creative, Media, Influencer, Commerce và Data không còn vận hành riêng lẻ mà được orchestration trong cùng một hệ thống hướng đến Business Performance.</p>
+    </div>
+    <div class="lang-content" data-group="p3" data-lang="en">
+      <h3>What Total Brand Communications Actually Integrates</h3>
+      <p class="body-text">Total Brand Communications was built to address an increasingly visible reality in the market: as consumers no longer move through a linear journey, businesses can no longer continue operating Brand Building and Performance Marketing as two separate systems.</p>
+      <p class="body-text">PMAX Total Brand Communications connects Strategy, Creative, Media, Influencer, Commerce, and Data into one unified growth engine designed to drive Business Performance.</p>
+    </div>
+
+    <div class="card-row cols-5">
+      <div class="card"><div class="tag">Strategy</div><h4>Business, Brand & Marketing Strategy</h4><p>Starting from the business challenge, building integrated marketing and brand strategies for real business outcomes.</p></div>
+      <div class="card"><div class="tag">Creative</div><h4>Creative Communications</h4><p>Big Idea to Creative Assets with a Creative-for-Performance mindset — creativity designed to drive commercial effectiveness.</p></div>
+      <div class="card"><div class="tag">Media</div><h4>O2O Media Model</h4><p>Online to Offline media orchestrated across Paid, Owned, Earned, Creator, and Commerce channels.</p></div>
+      <div class="card"><div class="tag">Creator</div><h4>Creator Ecosystem</h4><p>Creators as integrated communication assets — building relevance, trust, and conversion with specific audiences.</p></div>
+      <div class="card"><div class="tag">Science</div><h4>Marketing Science</h4><p>PAXY, MMM, CFP, ScanMax, AuditVista — the infrastructure that identifies what truly drives growth.</p></div>
+    </div>
+    <div class="format-ship">
+      <span class="format-chip">Solution Carousel</span>
+      <span class="format-chip">Client Handout</span>
+      <span class="format-chip">Motion Graphic</span>
+    </div>
+  </div>
+</section>
+
+<!-- PART 04 -->
+<section id="part04" class="sec-alt">
+  <div class="wrap">
+    <div class="part-header">
+      <div class="part-number">04</div>
+      <div><div class="part-title">Measuring Brand Investment Effectiveness</div><div class="part-subtitle">Credibility article — making marketing science understandable</div></div>
+    </div>
+    <div class="lang-tabs" data-group="p4">
+      <div class="lang-tab active" onclick="switchLang('p4','vi')">Tiếng Việt</div>
+      <div class="lang-tab" onclick="switchLang('p4','en')">English</div>
+    </div>
+    <div class="lang-content active" data-group="p4" data-lang="vi">
+      <h3>Đầu Tư Thương Hiệu Cần Được Đo Lường Đa Tầng</h3>
+      <p class="body-text">Thách thức lớn nhất của đầu tư thương hiệu hiện nay không còn nằm ở việc "có nên đầu tư hay không", mà nằm ở khả năng đo lường đúng tác động của thương hiệu đến tăng trưởng kinh doanh trong dài hạn.</p>
+      <p class="body-text">Measurement không còn chỉ là reporting sau campaign. Measurement đang trở thành nền tảng giúp doanh nghiệp đưa ra quyết định đầu tư thương hiệu hiệu quả, linh hoạt và có khả năng tối ưu liên tục theo thời gian.</p>
+    </div>
+    <div class="lang-content" data-group="p4" data-lang="en">
+      <h3>Brand Investment Needs Measurement Across Multiple Layers</h3>
+      <p class="body-text">The biggest challenge in brand investment is not only spending enough. It is knowing which part of the investment is creating communication quality, brand movement, media efficiency, and business impact.</p>
+      <p class="body-text">Measurement is not a reporting layer at the end. It is a management layer that improves how the next brand investment is planned.</p>
+    </div>
+
+    <div class="card-row cols-5">
+      <div class="card"><div class="num">P</div><h4>PAXY</h4><p>Multi-channel data & AI optimization. +35% efficiency uplift.</p></div>
+      <div class="card"><div class="num">M</div><h4>MMM</h4><p>Marketing Mix Modeling for cross-channel impact and budget reallocation.</p></div>
+      <div class="card"><div class="num">C</div><h4>CFP</h4><p>Creative for Performance — data analytics applied to creative effectiveness.</p></div>
+      <div class="card"><div class="num">S</div><h4>ScanMax</h4><p>Brand health monitoring powered by structured brand and media signals.</p></div>
+      <div class="card"><div class="num">A</div><h4>AuditVista</h4><p>Brand compliance and governance across executions and channels.</p></div>
+    </div>
+    <div class="format-ship">
+      <span class="format-chip">Thought Leadership</span>
+      <span class="format-chip">Infographic</span>
+      <span class="format-chip">Sales Kit Proof Page</span>
+    </div>
+  </div>
+</section>
+
+<!-- PART 05 -->
+<section id="part05" class="sec-deep">
+  <div class="wrap">
+    <div class="part-header">
+      <div class="part-number">05</div>
+      <div><div class="part-title">AI, Digital Platforms & the Next Phase of Brand Growth</div><div class="part-subtitle">Future-facing POV — thought leadership closing the series</div></div>
+    </div>
+    <div class="lang-tabs" data-group="p5">
+      <div class="lang-tab active" onclick="switchLang('p5','vi')">Tiếng Việt</div>
+      <div class="lang-tab" onclick="switchLang('p5','en')">English</div>
+    </div>
+    <div class="lang-content active" data-group="p5" data-lang="vi">
+      <h3>Lợi Thế Tăng Trưởng Tiếp Theo Thuộc Về Những Hệ Thống Thương Hiệu Có Khả Năng Đo Lường</h3>
+      <p class="body-text">Thị trường Marketing Việt Nam đang bước vào một giai đoạn chuyển đổi mới — nơi tăng trưởng không còn đến từ việc gia tăng độ phủ đơn thuần, mà đến từ khả năng kết nối giữa Brand Building, Communication, Commerce và Measurement trong cùng một hệ thống vận hành thống nhất.</p>
+      <p class="body-text">PMAX Total Brand Communications được thiết kế cho vai trò đó: một đối tác vận hành chiến lược giúp doanh nghiệp tích hợp và đo lường đầu tư thương hiệu trong cùng một growth system.</p>
+    </div>
+    <div class="lang-content" data-group="p5" data-lang="en">
+      <h3>The Next Growth Advantage Belongs to Integrated and Measurable Brand Systems</h3>
+      <p class="body-text">Vietnam's marketing landscape is entering a new transition period. Artificial intelligence is changing how ideas are produced, content is scaled, and marketing operations are optimized. In this environment, brand growth will not come from more isolated activity. It will come from better integration.</p>
+      <p class="body-text">PMAX Total Brand Communications is designed for that role: a strategic operating partner helping enterprises integrate and measure brand investment inside one growth system.</p>
+    </div>
+    <div class="format-ship">
+      <span class="format-chip">Executive POV Article</span>
+      <span class="format-chip">LinkedIn MD Post</span>
+      <span class="format-chip">Closing Video</span>
+    </div>
+  </div>
+</section>
+
+<!-- GTM FRAMEWORK -->
+<section id="gtm" class="sec-blue">
+  <div class="wrap">
+    <div class="eyebrow">GTM MVP Framework</div>
+    <h2>Five Activation Layers <em>for BOM.</em></h2>
+    <p class="lead">How this sales kit connects to website, PR, social, proof, and commercial packaging.</p>
+
+    <div class="gtm-grid">
+      <div class="gtm-item"><div class="icon">1</div><h4>Website Content</h4><p>Update BrandCom solution page with V4 narrative, operating model, and service architecture</p></div>
+      <div class="gtm-item"><div class="icon">2</div><h4>PR Article Series</h4><p>Master press release + 5-part serial content deployed over 3-4 weeks</p></div>
+      <div class="gtm-item"><div class="icon">3</div><h4>Social Media Serial</h4><p>LinkedIn carousel, 1080x1080 posts, motion graphics for each part</p></div>
+      <div class="gtm-item"><div class="icon">4</div><h4>Case Study Mapping</h4><p>Each solution article mapped to proof-of-work case studies</p></div>
+      <div class="gtm-item"><div class="icon">5</div><h4>Bundle Products</h4><p>Solution content mapped to sellable BrandCom packages for BD</p></div>
+    </div>
+
+    <!-- CASE STUDY MAPPING -->
+    <h3 style="margin-top:48px;margin-bottom:20px;color:var(--accent)">Layer 4: Solution ↔ Case Study Mapping</h3>
+    <table class="map-table">
+      <tr><th>Serial Part</th><th>Solution Theme</th><th>Proof Case Study</th><th>Key Metric</th></tr>
+      <tr><td>Part 01</td><td>Why integrated brand-performance</td><td class="highlight">TikTok Shop Mega 5.5</td><td>+70% GMV uplift, 200:1 ROI</td></tr>
+      <tr><td>Part 02</td><td>Closed-loop operating model</td><td class="highlight">M150 Market Entry</td><td>9 livestream events, E2E integration</td></tr>
+      <tr><td>Part 03</td><td>Integrated services (5 capabilities)</td><td class="highlight">VAS 20-Year Brand Milestone</td><td>6.5:1 Marketing ROI, +165% lead KPI</td></tr>
+      <tr><td>Part 04</td><td>Marketing science & measurement</td><td class="highlight">SSI Brand Reinvention</td><td>Gen Z segment reached, full brand refresh</td></tr>
+      <tr><td>Part 05</td><td>AI & next-phase brand growth</td><td class="highlight">PMAX Tech Stack (PAXY, MMM)</td><td>+35% efficiency uplift</td></tr>
+    </table>
+
+    <!-- BUNDLE PRODUCTS -->
+    <h3 style="margin-top:48px;margin-bottom:20px;color:var(--accent)">Layer 5: Solution ↔ Sellable Bundle Packages</h3>
+    <table class="map-table">
+      <tr><th>Bundle</th><th>What's Inside</th><th>Mapped Serial</th><th>Target Client</th></tr>
+      <tr><td class="highlight">Brand Launch Package</td><td>Brand strategy + Creative + O2O Media + Creator activation + MMM</td><td>Part 01, 02, 03</td><td>New market entrants, product launches</td></tr>
+      <tr><td class="highlight">IMC Thematic Package</td><td>Campaign strategy + Creative production + Integrated media + CFP</td><td>Part 03, 04</td><td>Seasonal campaigns, cultural moments</td></tr>
+      <tr><td class="highlight">Brand Repositioning Package</td><td>Brand audit (ScanMax) + Strategy + Creative overhaul + Media</td><td>Part 01, 03, 04</td><td>Legacy brands, perception shift</td></tr>
+      <tr><td class="highlight">Full Growth System</td><td>All 5 capabilities + Full marketing science stack</td><td>All Parts</td><td>Enterprise retainers, total partnership</td></tr>
+      <tr><td class="highlight">Measurement-First Package</td><td>PAXY + MMM + CFP + ScanMax + AuditVista</td><td>Part 04, 05</td><td>CMOs needing investment accountability</td></tr>
+    </table>
+  </div>
+</section>
+
+<!-- VOICE GUARDRAILS -->
+<section class="sec-alt">
+  <div class="wrap">
+    <div class="eyebrow">Voice Guardrails</div>
+    <h2>Deployment <em>Notes.</em></h2>
+    <div class="card-row cols-2">
+      <div class="card"><h4>Lead with business pressure</h4><p>Always start from the enterprise challenge before introducing PMAX capability. The reader should feel understood before being sold to.</p></div>
+      <div class="card"><h4>Consistent naming</h4><p>Use "Total Brand Communications" as the full solution name. "BrandCom" as the short internal reference after the full name is introduced once.</p></div>
+      <div class="card"><h4>EN follows VN logic</h4><p>English copy should stay close to Vietnamese logic and structure, but not be a mechanical word-for-word translation.</p></div>
+      <div class="card"><h4>Commercially serious, not promotional</h4><p>Avoid overclaiming. The tone should feel like a senior partner presenting to peers — not an ad.</p></div>
+    </div>
+    <div class="strategy-table" style="margin-top:32px">
+      <div class="cell label">Master PR</div>
+      <div class="cell value">Publish as official announcement. VN primary, EN for partner/client sharing.</div>
+      <div class="cell label">Serial Sequence</div>
+      <div class="cell value">Ship 5 parts over 3-4 weeks. Each part carries one strategic point, not a repeat of the full PR.</div>
+      <div class="cell label">Visual System</div>
+      <div class="cell value">INPUT → DEFINE → CREATE → DELIVER → LEARN as the recurring identity device across all formats.</div>
+      <div class="cell label">Owner Split</div>
+      <div class="cell value">COE/BrandCom owns business logic and claims. Marketing team owns design, video, social adaptation, and publishing.</div>
+      <div class="cell label">Fact-Check</div>
+      <div class="cell value">Validate 700+ brands, 250+ team, product names, leadership quote approval before media release.</div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section id="cta">
+  <div class="wrap">
+    <h2>Let's build <em>something.</em></h2>
+    <p class="lead" style="margin:0 auto">PMAX BrandCom — Total Marketing Partner for enterprises shaping Vietnam's next growth chapter.</p>
+    <div class="contact-row">
+      <div class="contact-item"><div class="label">Email</div><a href="mailto:contact@pmax.com.vn">contact@pmax.com.vn</a></div>
+      <div class="contact-item"><div class="label">Hotline</div><a href="tel:+842873001778">(+84) 28 7300 1778</a></div>
+      <div class="contact-item"><div class="label">Web</div><a href="https://www.pmax.com.vn" target="_blank">www.pmax.com.vn</a></div>
+    </div>
+  </div>
+</section>
+
+<footer>PMAX.BrandCom &middot; Total Marketing Partner &middot; Sales Kit V4 &middot; 2026</footer>
+
+<script>
+function switchLang(group, lang) {
+  document.querySelectorAll(`.lang-tab`).forEach(tab => {
+    if (tab.closest(`[data-group="${group}"]`) || tab.parentElement.dataset.group === group) {
+      tab.classList.remove('active');
+    }
+  });
+  document.querySelectorAll(`.lang-tabs[data-group="${group}"] .lang-tab`).forEach(tab => {
+    if ((lang === 'vi' && tab.textContent.includes('Việt')) || (lang === 'en' && tab.textContent.includes('English'))) {
+      tab.classList.add('active');
+    }
+  });
+  document.querySelectorAll(`.lang-content[data-group="${group}"]`).forEach(el => {
+    el.classList.toggle('active', el.dataset.lang === lang);
+  });
+}
+</script>
+</body>
+</html>
